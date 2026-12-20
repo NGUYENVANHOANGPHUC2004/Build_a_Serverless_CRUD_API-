@@ -1,5 +1,5 @@
 
-baseURL = "http://localhost:1313/"
+baseURL = "https://nguyenvanhoangphuc2004.github.io/Build_a_Serverless_CRUD_API-/"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 title = "INTERNSHIP REPORT "
@@ -28,7 +28,7 @@ weight = 2
 label = "English"
 locale = "en-US"
 weight = 1
-title = "INTERNSHIP REPORTkkkk"
+title = "INTERNSHIP REPORT"
 
 [languages.vi]
 label = "Tiếng Việt"
