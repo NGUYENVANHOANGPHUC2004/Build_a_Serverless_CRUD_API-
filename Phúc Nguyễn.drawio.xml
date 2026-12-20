@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="bVNUn3xWrH5tjUwNq2se">
+    <mxGraphModel dx="1500" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-2" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" value="AWS Cloud" vertex="1">
+          <mxGeometry height="390" width="630" x="180" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-4" parent="MMCmSCesxwjaW4Q_piFe-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#C925D1;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="490" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-5" parent="MMCmSCesxwjaW4Q_piFe-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="393" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-41" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-60" y="189" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-6" parent="MMCmSCesxwjaW4Q_piFe-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="100" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-7" parent="MMCmSCesxwjaW4Q_piFe-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="198" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-8" parent="MMCmSCesxwjaW4Q_piFe-2" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="295" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-9" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMCmSCesxwjaW4Q_piFe-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-10" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMCmSCesxwjaW4Q_piFe-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-11" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMCmSCesxwjaW4Q_piFe-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-12" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Invoke&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="207" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-13" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;CRUD&lt;/b&gt;&lt;div&gt;&lt;b&gt;(Read/Write)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="402" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-14" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Amazon DynamoDB&lt;/b&gt;&lt;div&gt;&lt;b&gt;Table: Items&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="469" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-17" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;AWS IAM&lt;/b&gt;&lt;div&gt;&lt;b&gt;IAM Role&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="207" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-18" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Amazon CloudWatch&lt;/b&gt;&lt;div&gt;&lt;b&gt;CloudWatch Logs&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="128" x="372" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-32" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="MMCmSCesxwjaW4Q_piFe-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-33" edge="1" parent="MMCmSCesxwjaW4Q_piFe-2" source="MMCmSCesxwjaW4Q_piFe-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="MMCmSCesxwjaW4Q_piFe-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-19" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;AWS Lambda&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="85" x="295" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-34" parent="MMCmSCesxwjaW4Q_piFe-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Amazon API Gateway&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="128" x="79" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-35" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.client;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="76" width="78" x="30" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-36" edge="1" parent="1" source="MMCmSCesxwjaW4Q_piFe-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMCmSCesxwjaW4Q_piFe-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Client&lt;/b&gt;&lt;div&gt;&lt;b&gt;(Postman/curl)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="39" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="MMCmSCesxwjaW4Q_piFe-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;HTTPS&lt;/b&gt;&lt;div&gt;&lt;b&gt;(JSON)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="301" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
