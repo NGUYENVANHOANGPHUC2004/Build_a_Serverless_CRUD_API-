@@ -1,0 +1,37 @@
+
+baseURL = "http://localhost:1313/"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+title = "INTERNSHIP REPORT "
+theme = "hugo-theme-learn"
+
+[params]
+  disableLandingPageButton = true
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  custom_css = ["css/theme-workshop.css"]
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.shortcuts]]
+name = "AWS Study Group - Blog"
+url = "https://awsstudygroup.com/"
+weight = 1
+
+[[menu.shortcuts]]
+name = "AWS Study Group - FB Group"
+url = "https://www.facebook.com/groups/awsstudygroupfcj"
+weight = 2
+
+[languages.en]
+label = "English"
+locale = "en-US"
+weight = 1
+title = "INTERNSHIP REPORTkkkk"
+
+[languages.vi]
+label = "Tiếng Việt"
+locale = "vi-VN"
+weight = 2
+title = "BÁO CÁO THỰC TẬP"
